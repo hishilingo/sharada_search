@@ -1,0 +1,1 @@
+python sharada_search.py "brahmapadayukta" --transliterate iast
