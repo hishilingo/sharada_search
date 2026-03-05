@@ -8,7 +8,6 @@ A command-line tool for searching Sanskrit texts on the Advaita Sharada website 
 - Input support for Devanagari, IAST, and common Roman transliterations
 - Automatic conversion from Roman/IAST to Devanagari for search
 - Output to console or text file
-- Cross-platform compatibility
 
 ## Installation
 
@@ -90,13 +89,6 @@ Common Sanskrit words in Roman script:
 - atman → आत्मन्
 - brahman → ब्रह्मन्
 - karma → कर्म
-- dharma → धर्म
-- moksha → मोक्ष
-- yoga → योग
-- vedanta → वेदान्त
-- advaita → अद्वैत
-- maya → माया
-- samsara → संसार
 
 ## Search Scope
 
@@ -124,9 +116,6 @@ The tool searches across all available texts on the Advaita Sharada website, inc
 
 ## Notes
 
-- The script supports accurate transliteration between Devanagari, IAST, and Roman scripts
-- Uses the `indic-transliteration` library for high-quality script conversion
-- Common Sanskrit words are pre-mapped for better Roman-to-Devanagari accuracy
 - Results are extracted from the website's HTML structure
 - Internet connection is required for searches
 - Output defaults to saving in `output.txt` if no specific output option is provided
@@ -140,6 +129,7 @@ The tool searches across all available texts on the Advaita Sharada website, inc
 ## License
 
 This tool is for educational and research purposes. Please respect the terms of use of the Advaita Sharada website.
+
 Idea / Development: Hishiryo, 2026.
 
 
